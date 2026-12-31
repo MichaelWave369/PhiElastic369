@@ -1,0 +1,42 @@
+test_balanced_arm_positions (test_benchmark.BenchmarkTests.test_balanced_arm_positions) ... ok
+test_checksum (test_benchmark.BenchmarkTests.test_checksum) ... ok
+test_complete_unique_pairs (test_benchmark.BenchmarkTests.test_complete_unique_pairs) ... ok
+test_dory_descriptors (test_benchmark.BenchmarkTests.test_dory_descriptors) ... ok
+test_manifest_deterministic (test_benchmark.BenchmarkTests.test_manifest_deterministic) ... ok
+test_mock_invalid_attempt (test_benchmark.BenchmarkTests.test_mock_invalid_attempt) ... ok
+test_mock_no_claim (test_benchmark.BenchmarkTests.test_mock_no_claim) ... ok
+test_qwen_descriptor (test_benchmark.BenchmarkTests.test_qwen_descriptor) ... ok
+test_all_four_fixture_depths (test_policy.PolicyTests.test_all_four_fixture_depths) ... ok
+test_ambiguous_loop (test_policy.PolicyTests.test_ambiguous_loop) ... ok
+test_backend_mismatch (test_policy.PolicyTests.test_backend_mismatch) ... ok
+test_bad_fingerprint (test_policy.PolicyTests.test_bad_fingerprint) ... ok
+test_bool_rejected (test_policy.PolicyTests.test_bool_rejected) ... ok
+test_cache_mode (test_policy.PolicyTests.test_cache_mode) ... ok
+test_claimed_actual_evidence (test_policy.PolicyTests.test_claimed_actual_evidence) ... ok
+test_claimed_real_consent (test_policy.PolicyTests.test_claimed_real_consent) ... ok
+test_contended (test_policy.PolicyTests.test_contended) ... ok
+test_context_overflow (test_policy.PolicyTests.test_context_overflow) ... ok
+test_critical_fail (test_policy.PolicyTests.test_critical_fail) ... ok
+test_deadline (test_policy.PolicyTests.test_deadline) ... ok
+test_duplicate_profile (test_policy.PolicyTests.test_duplicate_profile) ... ok
+test_expired_consent (test_policy.PolicyTests.test_expired_consent) ... ok
+test_future_resource (test_policy.PolicyTests.test_future_resource) ... ok
+test_invalid_digest (test_policy.PolicyTests.test_invalid_digest) ... ok
+test_invalid_loops (test_policy.PolicyTests.test_invalid_loops) ... ok
+test_low_gpu (test_policy.PolicyTests.test_low_gpu) ... ok
+test_low_ram (test_policy.PolicyTests.test_low_ram) ... ok
+test_lowest_and_deterministic (test_policy.PolicyTests.test_lowest_and_deterministic) ... ok
+test_malformed_profiles (test_policy.PolicyTests.test_malformed_profiles) ... ok
+test_no_profiles (test_policy.PolicyTests.test_no_profiles) ... ok
+test_profile_stale (test_policy.PolicyTests.test_profile_stale) ... ok
+test_risk (test_policy.PolicyTests.test_risk) ... ok
+test_spoof_room (test_policy.PolicyTests.test_spoof_room) ... ok
+test_stale_resource (test_policy.PolicyTests.test_stale_resource) ... ok
+test_unknown_class (test_policy.PolicyTests.test_unknown_class) ... ok
+test_wrong_consent (test_policy.PolicyTests.test_wrong_consent) ... ok
+test_wrong_policy (test_policy.PolicyTests.test_wrong_policy) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.023s
+
+OK

@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+models/
+Models/
+benchmarks/local/
+private/
+*.sqlite*
+*.log
