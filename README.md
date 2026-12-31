@@ -44,3 +44,7 @@ Run from a checkout with Python 3.10+. The demo intentionally uses invented fixt
 No actual model weights or GPU telemetry are bundled. Model licenses apply separately. Original code is MIT; see LICENSE. Human authority and independent review precede any integration.
 
 **Ledger Above Ego.**
+
+## R02 local hardware inventory (candidate)
+
+See [WaveLab G0 inventory packet](docs/WAVELAB_R02.md). The optional Windows-only collector performs bounded read-only queries and optional file hashing; it cannot authorize or execute inference. Keep output private. R01 mock workflow remains unchanged.
